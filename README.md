@@ -8,7 +8,7 @@
 <h1 align="center">Ahmed Medhat</h1>
 
 <p align="center">
-Full Stack Developer | Backend & Systems Engineer
+Full Stack Developer | Backend Engineer
 </p>
 
 ---
@@ -26,7 +26,7 @@ Focused on building reliable software systems with clean architecture principles
 ### Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,go,python,cpp,cs"/>
+<img src="https://skillicons.dev/icons?i=java,js,ts,php,python,go"/>
 </p>
 
 ---
@@ -34,12 +34,15 @@ Focused on building reliable software systems with clean architecture principles
 ### Backend & Architecture
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs"/>
+<img src="https://skillicons.dev/icons?i=spring,express,nestjs,laravel"/>
+</p>
+
+<p align="center">
 <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/>
 <img src="https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
 </p>
 
 ---
@@ -47,8 +50,7 @@ Focused on building reliable software systems with clean architecture principles
 ### Frontend
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css"/>
-<img src="https://img.shields.io/badge/Zustand-000000?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,redux"/>
 </p>
 
 ---
@@ -57,6 +59,9 @@ Focused on building reliable software systems with clean architecture principles
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis"/>
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma"/>
 <img src="https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge"/>
@@ -64,10 +69,24 @@ Focused on building reliable software systems with clean architecture principles
 
 ---
 
+### Testing & Quality
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=jest"/>
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white"/>
+<img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=mockito&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supertest-000000?style=for-the-badge"/>
+</p>
+
+---
 ### DevOps & Tools
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=docker,linux,git,github,postman"/>
+</p>
+<p align="center">
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 </p>
 
